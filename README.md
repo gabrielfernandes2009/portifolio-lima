@@ -1,223 +1,146 @@
-# Portfólio Pessoal – Gabriel Fernandes
+<div align="center">
 
-Portfólio pessoal desenvolvido com HTML e CSS, com JavaScript para impressão, como atividade prática da Unidade Curricular **LIMA – Linguagem de Marcação** do curso de Desenvolvimento de Sistemas.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b2e1e,50:145338,100:2ecc71&height=210&section=header&text=Portf%C3%B3lio%20Pessoal&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Gabriel%20Fernandes%20%E2%80%A2%20Desenvolvimento%20de%20Sistemas&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Banner Portfólio Gabriel Fernandes"/>
 
-O site apresenta a trajetória, os interesses e os projetos de Gabriel Fernandes em uma interface moderna, responsiva e com navegação organizada.
+<p align="center">
+  <em>Portfólio pessoal desenvolvido com HTML e CSS, com JavaScript para impressão, como atividade prática da Unidade Curricular <strong>LIMA – Linguagem de Marcação</strong> do curso de Desenvolvimento de Sistemas.</em>
+</p>
 
-## Link do portfólio
+<p align="center">
+  <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML">
+    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  </a>
+  <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS">
+    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  </a>
+  <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript">
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  </a>
+  <img src="https://img.shields.io/badge/Responsivo-Mobile%20%26%20Desktop-2ecc71?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Responsivo"/>
+  <img src="https://img.shields.io/badge/Print%20Ready-A4%20%2F%20PDF-145338?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Print Ready"/>
+</p>
 
-- Repositório do projeto: https://github.com/gabrielfernandes2009/portifolio-lima
+<p align="center">
+  <a href="https://github.com/gabrielfernandes2009/portifolio-lima">
+    <img src="https://img.shields.io/badge/%F0%9F%93%82_Reposit%C3%B3rio_GitHub-181717?style=flat-square" alt="Repositório"/>
+  </a>
+  &nbsp;
+  <a href="http://127.0.0.1:5500/portifolio%20lima/">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80_Abrir_no_Live_Server-007ACC?style=flat-square" alt="Live Server"/>
+  </a>
+  &nbsp;
+  <a href="https://estrela-de-belem.netlify.app">
+    <img src="https://img.shields.io/badge/%E2%9C%A8_Demo_Estrela_de_Bel%C3%A9m-2ecc71?style=flat-square" alt="Demo Estrela de Belém"/>
+  </a>
+</p>
 
-Esse endereço abre os arquivos do projeto. Para divulgar o site como uma página pública, publique-o em um serviço de hospedagem e substitua ou complemente este link com a URL publicada.
+<p align="center">
+  <a href="#-sobre-o-projeto">Sobre</a> •
+  <a href="#-funcionalidades-e-seções">Seções</a> •
+  <a href="#-recursos-aplicados">Recursos</a> •
+  <a href="#-estrutura-de-arquivos">Estrutura</a> •
+  <a href="#-como-executar-e-comandos">Execução</a> •
+  <a href="#-detalhes-técnicos">Detalhes Técnicos</a> •
+  <a href="#-melhorias-e-autor">Autor</a>
+</p>
 
-## Sobre o projeto
+</div>
 
-Este portfólio funciona como uma vitrine profissional e acadêmica. Ele reúne uma apresentação pessoal, projetos publicados, habilidades técnicas, áreas de interesse e links para redes profissionais.
+---
 
-### Objetivo
+## 🎯 Sobre o Projeto
 
-- Apresentar projetos e competências em desenvolvimento web.
-- Demonstrar conhecimentos de estruturação semântica com HTML.
-- Aplicar estilização, responsividade e efeitos visuais com CSS.
-- Criar uma experiência clara e adaptável a diferentes tamanhos de tela.
+Este portfólio apresenta a trajetória, os interesses e os projetos de **Gabriel Fernandes** em uma interface moderna, responsiva e com navegação organizada, funcionando como uma vitrine profissional e acadêmica para **recrutadores, empresas, colegas e pessoas interessadas nos projetos e na trajetória do autor**.
 
-**Público-alvo:** recrutadores, empresas, colegas e pessoas interessadas nos projetos e na trajetória do autor.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 Objetivos</h3>
+      <ul>
+        <li>Apresentar projetos e competências em desenvolvimento web.</li>
+        <li>Demonstrar conhecimentos de estruturação semântica com <b>HTML5</b>.</li>
+        <li>Aplicar estilização, responsividade e efeitos visuais com <b>CSS3</b>.</li>
+        <li>Criar uma experiência clara e adaptável a computadores, tablets e celulares.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎨 Identidade Visual & Responsividade</h3>
+      <ul>
+        <li><b>Paleta:</b> Fundo verde-escuro, superfícies em tons de verde, texto claro e <b>verde-menta</b> como cor de destaque, com contraste, espaçamento, cards e hierarquia tipográfica planejados para facilitar a leitura.</li>
+        <li><b>Breakpoints:</b> Adaptação para telas menores que <code>760px</code> e <code>440px</code>.</li>
+        <li><b>Acessibilidade:</b> Estados de foco visível, atributos ARIA e suporte a <code>prefers-reduced-motion</code> (mantendo a caminhada do cavalo ativa conforme solicitado).</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-## Tecnologias utilizadas
+> **💡 Nota sobre o Live Server:** O link `http://127.0.0.1:5500/portifolio%20lima/` funciona somente no computador em que o servidor está ativo. Para outras pessoas acessarem o portfólio pela internet, publique-o em um serviço de hospedagem e compartilhe a URL pública.
 
-- HTML5
-- CSS3
-- JavaScript para abrir a janela de impressão do navegador.
+---
 
-## Funcionalidades e seções
+## ✨ Funcionalidades e Seções
 
-- Cabeçalho com navegação por âncoras.
-- Carrossel com apresentação e habilidades.
-- Seção **Sobre mim**, com trajetória e interesses.
-- Carrossel de projetos com Estrela de Belém e Incluir.
-- Seção **Habilidades**, com HTML, CSS, Flexbox e aprendizado contínuo.
-- Seção **Conexões e redes**.
-- Botão para imprimir ou salvar o portfólio em PDF.
-- Rodapé com identificação do portfólio.
-- Layout responsivo para computadores, tablets e celulares.
+| Seção / Recurso | Descrição |
+| :--- | :--- |
+| **🧭 Cabeçalho & Navegação** | Menu superior com navegação interna por âncoras. |
+| **🐎 Banner Animado** | Carrossel inicial com apresentação, habilidades, múltiplos backgrounds, gradientes e animação SVG do cavalo. |
+| **👤 Sobre Mim** | Seção com trajetória e interesses organizada em colunas CSS (`column-count` e `column-gap`). |
+| **🎠 Carrossel de Projetos** | Vitrine interativa sem JavaScript destacando os projetos **Estrela de Belém** e **Incluir**. |
+| **⚡ Habilidades** | Tags e destaques em HTML5, CSS3, Flexbox e aprendizado contínuo. |
+| **🌐 Conexões e Redes** | Botões de acesso rápido para perfis profissionais e sociais. |
+| **🖨️ Impressão / PDF** | Botão para imprimir ou salvar o portfólio limpo em papel A4 / PDF. |
+| **📌 Rodapé** | Identificação completa do portfólio e do autor. |
 
-## Como imprimir ou salvar em PDF
+### 🌟 Projeto em Destaque: Estrela de Belém
+> Portal de conteúdo católico com orações, liturgia diária, conteúdos sobre santos e notícias da Igreja.  
+> 🔗 **Demonstração:** [estrela-de-belem.netlify.app](https://estrela-de-belem.netlify.app)
 
-O botão chama o recurso de impressão do navegador. Na janela que abrir, escolha **Salvar como PDF** para gerar o arquivo.
+---
 
-No HTML, o botão tem um identificador usado pelo JavaScript:
+## 🛠️ Recursos Aplicados
 
-```html
-<button id="print-portfolio" type="button">
-    Imprimir / Salvar em PDF
-</button>
-```
+<table>
+  <tr>
+    <th width="33%">🧱 Estrutura HTML5</th>
+    <th width="34%">🎨 Estilização CSS3</th>
+    <th width="33%">⚡ JavaScript</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      • Elementos semânticos: <code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>, <code>article</code> e <code>footer</code><br><br>
+      • Acessibilidade com <code>aria-label</code> e <code>aria-hidden</code><br><br>
+      • Navegação interna por identificadores (<code>id</code>) e links<br><br>
+      • Links externos com <code>target="_blank"</code> e <code>rel="noopener noreferrer"</code> (<code>noopener</code> impede controle via <code>window.opener</code> e <code>noreferrer</code> oculta o endereço de referência)
+    </td>
+    <td valign="top">
+      • Seletores de elemento, classe, ID, agrupados e avançados (pseudo-classes e combinadores)<br><br>
+      • Variáveis CSS (<code>--var</code>) com cores em Hex, <code>rgb()</code>, <code>rgba()</code> e <code>currentColor</code><br><br>
+      • Layout com <b>Flexbox</b>, <b>Grid</b> e <b>CSS Columns</b> (<code>column-count</code> e <code>column-gap</code>)<br><br>
+      • Gradientes no banner, botões e rodapé; múltiplos backgrounds no banner; <code>border-image</code> no card especial do projeto <i>Incluir</i><br><br>
+      • Transições no menu, botões e cards; transformações 2D com <code>translate()</code>, <code>scale()</code> e <code>rotate()</code><br><br>
+      • Animação do cavalo em <code>images/cavalo.svg</code> (deslocamento ida e volta no banner e movimento alternado das pernas)<br><br>
+      • Fonte local via <code>@font-face</code>, foco visível, breakpoints (<code>&lt;760px</code> e <code>&lt;440px</code>) e estilos de impressão (<code>@page</code> e <code>@media print</code>)
+    </td>
+    <td valign="top">
+      • Localização do botão pelo ID <code>print-portfolio</code> no DOM com validação de tipo (<code>HTMLButtonElement</code>)<br><br>
+      • Registro de evento de clique para abrir a janela nativa de impressão do navegador via <code>window.print()</code>
+    </td>
+  </tr>
+</table>
 
-No arquivo `js/portfolio.js`, o JavaScript encontra o botão e registra a ação de clique:
+---
 
-```js
-const printButton = document.getElementById("print-portfolio");
-
-if (!(printButton instanceof HTMLButtonElement)) {
-    throw new Error("Botão de impressão não encontrado.");
-}
-
-printButton.addEventListener("click", () => window.print());
-```
-
-No CSS, `@page` define o papel A4 e as margens; `@media print` aplica a versão para impressão e oculta elementos interativos, como o botão e os controles dos carrosséis.
-
-## Recursos aplicados
-
-### Estrutura HTML
-
-- Uso de elementos semânticos, como `header`, `nav`, `main`, `section`, `article` e `footer`.
-- Uso de atributos de acessibilidade, como `aria-label` e `aria-hidden`.
-- Navegação interna por meio de identificadores e links.
-- Uso de `target="_blank"` para abrir links externos em outra aba. O atributo `rel="noopener noreferrer"` aumenta a segurança: `noopener` impede que a página aberta controle a página original por `window.opener`, e `noreferrer` evita enviar o endereço da página original como referência.
-
-### Estilização CSS
-
-- Seletores de elemento, classe, ID, agrupados e avançados, incluindo pseudo-classes e combinadores.
-- Variáveis CSS para definir uma paleta consistente.
-- Cores em formatos hexadecimal, `rgb()`, `rgba()` e `currentColor`.
-- Gradientes no banner, nos botões e no rodapé; múltiplos backgrounds no banner.
-- Layout com Flexbox, Grid e design responsivo.
-- CSS Columns na biografia com `column-count` e `column-gap`.
-- Carrossel de projetos controlado por botões de opção HTML e seletores CSS, sem JavaScript.
-- Transições no menu, nos botões e nos cards de projetos.
-- Transformações 2D com `translate()`, `scale()` e `rotate()`.
-- Animação do cavalo: deslocamento de ida e volta no banner e movimento alternado das pernas em `images/cavalo.svg`.
-- Fonte local configurada com `@font-face`.
-- `border-image` no card especial do projeto Incluir.
-- Estilos de impressão com `@page` e `@media print`; o botão chama `window.print()`.
-- Estados de foco visível para melhorar a acessibilidade.
-- Media queries para larguras menores que 760 px e 440 px.
-- Respeito a `prefers-reduced-motion` nos efeitos gerais; a caminhada do cavalo permanece ativa conforme solicitado.
-
-## O que é Flexbox?
-
-**Flexbox** (ou *Flexible Box Layout*) é um modelo de CSS para organizar e alinhar elementos em uma direção por vez: em linha ou em coluna. Ele facilita a distribuição dos itens e a adaptação do layout a diferentes larguras de tela.
-
-Para ativá-lo, use `display: flex` no elemento que contém os itens. Algumas propriedades comuns são:
-
-- `flex-direction`: define se os itens ficam em linha (`row`) ou coluna (`column`).
-- `justify-content`: distribui os itens ao longo do eixo principal.
-- `align-items`: alinha os itens no eixo cruzado.
-- `gap`: define o espaço entre os itens.
-- `flex-wrap`: permite que os itens quebrem para outra linha quando falta espaço.
-
-No portfólio, Flexbox organiza, por exemplo, os links do menu, o conteúdo dos destaques, as tags de habilidades e os botões de redes sociais. Um exemplo usado no menu:
-
-```css
-.nav {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-}
-```
-
-Nesse exemplo, `display: flex` ativa o layout; `align-items` alinha os itens verticalmente; `justify-content` coloca espaço entre eles; e `gap` define a distância mínima entre os itens.
-
-## Estrutura de arquivos
+## 📁 Estrutura de Arquivos
 
 ```text
 portifolio lima/
-├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── portfolio.js
-└── images/
-    ├── cavalo.svg
-    ├── estrela-de-belem.svg
-    ├── incluir.png
-    └── foto gabriel.jpg
-```
-
-## Como executar
-
-Não é necessária instalação de dependências.
-
-1. Faça o download ou clone este repositório.
-2. Acesse a pasta `portifolio lima`.
-3. Abra o arquivo `index.html` no navegador.
-
-Também é possível executar o projeto com a extensão **Live Server** do VS Code.
-
-```text
-cd "portifolio lima"
-code .
-```
-
-Em seguida, abra `index.html` e use o Live Server.
-
-## Comandos aprendidos
-
-> Os comandos abaixo ajudam a navegar pelo projeto, abrir o projeto no VS Code e publicar alterações no GitHub.
-
-| Comando | Finalidade |
-|---|---|
-| `cd "portifolio lima"` | Acessa a pasta do projeto no terminal. |
-| `code .` | Abre a pasta atual no VS Code. |
-| `git clone <url-do-repositorio>` | Copia o repositório remoto para o computador. |
-| `git status` | Exibe os arquivos modificados e o estado do repositório. |
-| `git add .` | Adiciona todas as alterações à área de preparação. |
-| `git commit -m "Descrição da alteração"` | Salva uma nova versão das alterações no repositório local. |
-| `git push` | Envia os commits locais para o GitHub. |
-| `git pull` | Atualiza o projeto local com as alterações do repositório remoto. |
-
-## Projeto em destaque
-
-### Estrela de Belém
-
-Portal de conteúdo católico com orações, liturgia diária, conteúdos sobre santos e notícias da Igreja.
-
-- Demonstração: https://estrela-de-belem.netlify.app
-
-## Como funciona o carrossel de projetos
-
-O carrossel usa HTML e CSS, sem JavaScript:
-
-1. Cada projeto fica em um `<article class="project-slide">` dentro de `.project-carousel-track`.
-2. Um `<input type="radio">` representa cada projeto. Todos usam o mesmo atributo `name` para permitir selecionar apenas um.
-3. Um `<label>` com `for` correspondente a cada `id` funciona como controle clicável.
-4. No CSS, o seletor `:checked` move a faixa para exibir o projeto selecionado; `transition` suaviza a mudança.
-
-Para adicionar outro projeto, crie um novo radio com um `id` exclusivo, adicione um `<article>` com o conteúdo e uma label ligada ao mesmo `id`. Como a faixa atual tem dois slides, atualize também a largura da faixa, o tamanho de cada slide e o seletor CSS que define o deslocamento. Mantenha os IDs únicos e ajuste a regra de deslocamento conforme a posição do novo slide.
-
-## Responsividade
-
-O projeto possui breakpoints para adaptar o conteúdo a diferentes dispositivos:
-
-- Telas menores que 760 px.
-- Telas menores que 440 px.
-- Preferência de movimento reduzido do usuário.
-
-## Identidade visual
-
-A identidade visual utiliza fundo azul escuro, superfícies em tons de azul, texto claro e ciano como cor de destaque. O contraste, o espaçamento, os cards e a hierarquia tipográfica foram organizados para facilitar a leitura e a navegação.
-
-## Possíveis melhorias
-
-- Substituir o link genérico do LinkedIn pelo perfil correto.
-- Confirmar os links das redes sociais e adicionar uma forma de contato, se desejado.
-- Completar a descrição e incluir um link para o projeto Incluir, quando disponível.
-- Preparar o wireframe e o planejamento do conteúdo, caso ainda não tenham sido entregues.
-
-## Autor
-
-**Gabriel Fernandes**
-
-- GitHub: https://github.com/gabrielfernandes200
-- LinkedIn: https://www.linkedin.com/
-- Instagram: https://www.instagram.com/gafernandes123
-
-> Os links acima devem ser substituídos pelos perfis pessoais correspondentes caso ainda sejam provisórios.
-
-## Contexto acadêmico
-
-- Curso: Desenvolvimento de Sistemas
-- Unidade Curricular: LIMA – Linguagem de Marcação
-- Modalidade: Projeto Integrador baseado em Competências (MSEP)
+├── 📄 index.html                # Estrutura principal e semântica da página
+├── 📁 css/
+│   └── 🎨 style.css             # Estilização, responsividade, carrossel CSS e @media print
+├── 📁 js/
+│   └── ⚡ portfolio.js          # Lógica do botão de impressão / salvar em PDF
+└── 📁 images/
+    ├── 🐴 cavalo.svg            # Ilustração vetorial animada do banner
+    ├── ⭐ estrela-de-belem.svg  # Identidade visual do projeto Estrela de Belém
+    ├── 🤝 incluir.png           # Imagem de destaque do projeto Incluir
+    └── 👤 foto gabriel.jpg      # Foto de perfil do autor

@@ -6,13 +6,13 @@
 
 :root {
     color-scheme: dark;
-    --color-bg: #061326;
-    --color-surface: #0b2240;
-    --color-surface-light: #102b4b;
-    --color-text: #f2f8ff;
-    --color-muted: #bdd0e2;
-    --color-accent: #00d2ff;
-    --color-border: #23486c;
+    --color-bg: #071a12;
+    --color-surface: #0d2b1d;
+    --color-surface-light: #143a28;
+    --color-text: #eff8f1;
+    --color-muted: #b8d2c0;
+    --color-accent: #86efac;
+    --color-border: #28583b;
 }
 
 * {
@@ -56,7 +56,7 @@ a:focus-visible {
     top: 0;
     z-index: 2;
     border-bottom: 1px solid var(--color-border);
-    background: rgba(6, 19, 38, 0.94);
+    background: rgba(7, 26, 18, 0.94);
     backdrop-filter: blur(12px);
 }
 
@@ -127,8 +127,8 @@ a:focus-visible {
     border: 1px solid var(--color-border);
     border-radius: 24px;
     background:
-        radial-gradient(circle at 90% 15%, rgba(0, 210, 255, 0.16), transparent 28%),
-        linear-gradient(125deg, #0b2240, #102b4b);
+        radial-gradient(circle at 90% 15%, rgba(134, 239, 172, 0.16), transparent 28%),
+        linear-gradient(125deg, var(--color-surface), var(--color-surface-light));
     box-shadow: 0 24px 70px rgb(0 0 0 / 25%);
 }
 
@@ -230,7 +230,7 @@ a:focus-visible {
 }
 
 .slide-habilidades {
-    background: linear-gradient(110deg, transparent 55%, rgb(0 210 255 / 5%));
+    background: linear-gradient(110deg, transparent 55%, rgb(134 239 172 / 5%));
 }
 
 .slide-tags {
@@ -279,7 +279,7 @@ a:focus-visible {
 #slide-habilidades:checked ~ .carrossel-controles label[for="slide-habilidades"] {
     border-color: var(--color-accent);
     background: var(--color-accent);
-    color: #041423;
+    color: #102519;
 }
 
 #slide-perfil:focus-visible ~ .carrossel-controles label[for="slide-perfil"],
@@ -306,12 +306,12 @@ a:focus-visible {
 }
 
 .button-primary {
-    background: linear-gradient(120deg, var(--color-accent), #71e6ff);
-    color: #041423;
+    background: linear-gradient(120deg, var(--color-accent), #bbf7d0);
+    color: #102519;
 }
 
 .button-primary:hover {
-    background: #71e6ff;
+    background: #bbf7d0;
 }
 
 .button-outline {
@@ -320,7 +320,7 @@ a:focus-visible {
 }
 
 .button-outline:hover {
-    background: rgb(0 210 255 / 10%);
+    background: rgb(134 239 172 / 10%);
 }
 
 .section {
@@ -387,8 +387,8 @@ a:focus-visible {
 .bio-tags span {
     padding: 0.3rem 0.75rem;
     border-radius: 999px;
-    background-color: #e0e7ff;
-    color: #1d4ed8;
+    background-color: #d1fae5;
+    color: #14532d;
     font-size: 0.8rem;
     font-weight: 600;
     transition: transform 160ms ease;
@@ -400,7 +400,7 @@ a:focus-visible {
 
 .section-tinted {
     border-block: 1px solid var(--color-border);
-    background: #081a30;
+    background: #0a2117;
 }
 
 .project-carousel {
@@ -457,7 +457,7 @@ a:focus-visible {
 #projeto-incluir:checked ~ .project-carousel-controls label[for="projeto-incluir"] {
     border-color: var(--color-accent);
     background: var(--color-accent);
-    color: #041423;
+    color: #102519;
 }
 
 #projeto-estrela:focus-visible ~ .project-carousel-controls label[for="projeto-estrela"],
@@ -483,7 +483,7 @@ a:focus-visible {
 
 .project-card-incluir {
     border: 4px solid transparent;
-    border-image: linear-gradient(135deg, var(--color-accent), #ff9f43, #d946ef) 1;
+    border-image: linear-gradient(135deg, var(--color-accent), #bef264, #34d399) 1;
 }
 
 .project-image {
@@ -491,7 +491,7 @@ a:focus-visible {
     min-height: 290px;
     align-items: center;
     justify-content: center;
-    background: #0d2b49;
+    background: #103522;
 }
 
 .project-image img {
@@ -588,7 +588,7 @@ a:focus-visible {
 
 .contact-section {
     border-top: 1px solid var(--color-border);
-    background: #081a30;
+    background: #0a2117;
 }
 
 .contact-content {
@@ -604,7 +604,7 @@ a:focus-visible {
 
 .site-footer {
     padding-block: 22px;
-    background: linear-gradient(110deg, #061326, #0b2240, #061326);
+    background: linear-gradient(110deg, var(--color-bg), var(--color-surface), var(--color-bg));
     color: var(--color-muted);
     text-align: center;
 }
