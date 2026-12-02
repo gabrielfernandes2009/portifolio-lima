@@ -41,7 +41,9 @@
   <a href="#-estrutura-de-arquivos">Estrutura</a> •
   <a href="#-como-executar-e-comandos">Execução</a> •
   <a href="#-detalhes-técnicos">Detalhes Técnicos</a> •
-  <a href="#-melhorias-e-autor">Autor</a>
+  <a href="#-testes-e-compatibilidade">Testes</a> •
+  <a href="#-melhorias-futuras">Melhorias</a> •
+  <a href="#-autor">Autor</a>
 </p>
 
 </div>
@@ -144,3 +146,147 @@ portifolio lima/
     ├── ⭐ estrela-de-belem.svg  # Identidade visual do projeto Estrela de Belém
     ├── 🤝 incluir.png           # Imagem de destaque do projeto Incluir
     └── 👤 foto gabriel.jpg      # Foto de perfil do autor
+```
+
+---
+
+## 🖼️ Prévia do Projeto
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="portifolio%20lima/images/foto%20gabriel.jpg" width="220" alt="Foto de perfil utilizada no portfólio"/>
+      <br/>
+      <b>Apresentação pessoal</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="portifolio%20lima/images/estrela-de-belem.svg" width="220" alt="Identidade visual do projeto Estrela de Belém"/>
+      <br/>
+      <b>Projeto Estrela de Belém</b>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="portifolio%20lima/images/incluir.png" width="220" alt="Logotipo do projeto Incluir"/>
+      <br/>
+      <b>Projeto Incluir</b>
+    </td>
+  </tr>
+</table>
+
+> Capturas completas da interface podem ser adicionadas posteriormente em uma pasta `screenshots/` do repositório.
+
+---
+
+## 🚀 Como Executar e Comandos
+
+### Pré-requisitos
+
+- Navegador moderno, como Google Chrome, Microsoft Edge ou Firefox.
+- Editor de código, como VS Code.
+- Opcional: extensão **Live Server** para VS Code.
+
+### Executar pelo Live Server
+
+1. Abra a pasta do repositório no VS Code.
+2. Clique com o botão direito no arquivo `portifolio lima/index.html`.
+3. Selecione **Open with Live Server**.
+4. Acesse a página exibida pelo servidor local.
+
+### Executar diretamente
+
+Você também pode abrir o arquivo `portifolio lima/index.html` diretamente no navegador.
+
+### Clonar o repositório
+
+```bash
+git clone https://github.com/gabrielfernandes2009/portifolio-lima.git
+cd portifolio-lima
+```
+
+Em seguida, abra `portifolio lima/index.html`.
+
+---
+
+## 🔧 Detalhes Técnicos
+
+- Os dois carrosséis são controlados por inputs do tipo `radio` e pelo seletor `:checked` do CSS.
+- Não é necessário JavaScript para trocar os slides ou navegar pelos projetos.
+- O JavaScript é usado para identificar o botão de impressão e executar `window.print()`.
+- O layout utiliza Flexbox, Grid e CSS Columns.
+- O projeto possui breakpoints principais em `760px` e `440px`.
+- As animações respeitam `prefers-reduced-motion`; o cavalo permanece ativo por opção visual do projeto.
+- Na impressão, o conteúdo é reorganizado para formato claro em A4, sem controles e elementos decorativos.
+- Os links externos usam `target="_blank"` com `rel="noopener noreferrer"` para reduzir riscos ao abrir novas abas.
+
+---
+
+## ✅ Testes e Compatibilidade
+
+| Item testado | Resultado |
+| :--- | :--- |
+| Navegação por links internos | Verificar se todas as seções abrem no identificador correto |
+| Carrossel principal | Verificar a troca entre apresentação e habilidades |
+| Carrossel de projetos | Verificar a troca entre Estrela de Belém e Incluir |
+| Layout desktop | Testar em tela ampla e resolução intermediária |
+| Layout mobile | Testar em telas menores que `760px` e `440px` |
+| Impressão/PDF | Testar com tamanho A4 e margens padrão |
+| Acessibilidade básica | Verificar foco visível, textos alternativos e navegação por teclado |
+
+Foi planejado para navegadores modernos com suporte a HTML5, CSS Grid, Flexbox, CSS Columns e SVG.
+
+---
+
+## 🌱 Melhorias Futuras
+
+- Publicar uma versão pública permanente em GitHub Pages ou Netlify.
+- Adicionar capturas de tela completas da página em computador e celular.
+- Substituir os perfis fictícios pelos links pessoais reais.
+- Adicionar mais detalhes e demonstração ao projeto Incluir.
+- Criar uma versão em inglês do portfólio.
+- Expandir as habilidades conforme novos conteúdos forem estudados.
+- Adicionar um campo de contato ou formulário.
+- Melhorar continuamente as validações de HTML, CSS e acessibilidade.
+
+---
+
+## ⚠️ Pontos de Atenção
+
+- O link `127.0.0.1:5500` funciona somente enquanto o Live Server estiver ativo no computador local.
+- O perfil do LinkedIn presente no HTML deve ser substituído pelo endereço pessoal real.
+- A informação do perfil do GitHub deve apontar para `gabrielfernandes2009`.
+- O projeto Incluir ainda não possui uma demonstração pública informada no portfólio.
+
+---
+
+## 👤 Autor
+
+**Gabriel Fernandes**
+
+- Estudante de Desenvolvimento de Sistemas
+- Interesse em desenvolvimento web e criação de soluções com impacto positivo
+- Projetos de destaque: Estrela de Belém e Incluir
+
+### Contato
+
+- **GitHub:** [gabrielfernandes2009](https://github.com/gabrielfernandes2009)
+- **Instagram:** [@gafernandes123](https://www.instagram.com/gafernandes123)
+- **LinkedIn:** adicionar o endereço pessoal real
+
+---
+
+## 📄 Licença
+
+Este é um projeto acadêmico desenvolvido para a Unidade Curricular LIMA — Linguagem de Marcação.
+
+Não há uma licença comercial definida. Os direitos sobre o conteúdo, as imagens e a identidade visual pertencem a seus respectivos autores. Use o código como referência para estudos e adapte-o conforme a atividade acadêmica permitida.
+
+---
+
+## 🙏 Referências
+
+- [MDN Web Docs — HTML](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
+- [MDN Web Docs — CSS](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
+- [MDN Web Docs — JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+- [VS Code Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
+- [Netlify](https://www.netlify.com/)
