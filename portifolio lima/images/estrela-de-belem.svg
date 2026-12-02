@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title description">
+  <title id="title">Estrela de Belém</title>
+  <desc id="description">Uma estrela brilhante sobre um horizonte azul noturno.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08172e"/>
+      <stop offset="1" stop-color="#173d68"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#fff5c2" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffe89a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#sky)"/>
+  <circle cx="450" cy="205" r="155" fill="url(#glow)"/>
+  <path d="M450 76 471 173 568 194 471 215 450 312 429 215 332 194 429 173Z" fill="#fff3b0"/>
+  <path d="M0 430 170 360 305 431 450 345 590 430 735 355 900 425V600H0Z" fill="#0b2542"/>
+  <path d="M0 480 190 420 340 488 505 410 680 484 820 423 900 455V600H0Z" fill="#07182d"/>
+  <text x="450" y="520" fill="#f2f8ff" font-family="Georgia, serif" font-size="48" text-anchor="middle" letter-spacing="3">ESTRELA DE BELÉM</text>
+  <text x="450" y="558" fill="#bdd0e2" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" letter-spacing="5">FÉ · ORAÇÃO · COMUNIDADE</text>
+</svg>

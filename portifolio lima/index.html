@@ -6,6 +6,7 @@
     <meta name="description" content="Portfólio de estudante de desenvolvimento web, com projetos e habilidades em HTML e CSS.">
     <title>Portfólio | Estudante de Desenvolvimento Web</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/portfolio.js" defer></script>
 </head>
 <body>
     <header class="site-header">
@@ -23,7 +24,6 @@
     <main>
         <section class="carrossel container" id="inicio" aria-label="Destaques do portfólio">
             <input class="carrossel-radio" type="radio" name="destaque" id="slide-perfil" checked>
-            <input class="carrossel-radio" type="radio" name="destaque" id="slide-projeto">
             <input class="carrossel-radio" type="radio" name="destaque" id="slide-habilidades">
 
             <div class="carrossel-janela">
@@ -39,22 +39,6 @@
                             <a class="button button-primary" href="#projetos">Conheça meus projetos</a>
                         </div>
                         <img class="foto-perfil" src="images/foto%20gabriel.jpg" alt="Foto de Gabriel">
-                    </article>
-
-                    <article class="carrossel-slide slide-projeto">
-                        <div class="slide-conteudo">
-                            <p class="eyebrow">Projeto em destaque</p>
-                            <h2>Vida Selvagem das Orcas</h2>
-                            <p class="hero-text">
-                                Uma página educativa criada para praticar estrutura HTML,
-                                estilos CSS e organização de conteúdo.
-                            </p>
-                            <a class="button button-primary" href="projetos/orcas.html">Ver projeto</a>
-                        </div>
-                        <div class="projeto-destaque" aria-hidden="true">
-                            <span>ORCA</span>
-                            <span>WEB</span>
-                        </div>
                     </article>
 
                     <article class="carrossel-slide slide-habilidades">
@@ -77,52 +61,97 @@
                 </div>
             </div>
 
-            <img class="cavalo-animado" src="images/cavalo.svg" alt="Ilustração de um cavalo correndo">
+            <div class="carrossel-trilha">
+                <img class="cavalo-animado" src="images/cavalo.svg" alt="Ilustração de um cavalo caminhando">
+            </div>
 
             <div class="carrossel-controles" role="group" aria-label="Escolher destaque">
                 <label for="slide-perfil">Apresentação</label>
-                <label for="slide-projeto">Projeto</label>
                 <label for="slide-habilidades">Habilidades</label>
             </div>
         </section>
 
         <section class="section container" id="sobre">
             <p class="eyebrow">Um pouco da minha trajetória</p>
-            <h2>Sobre mim</h2>
-            <p class="section-intro">
-                Sou estudante e estou desenvolvendo minha base em criação de sites.
-                Tenho interesse em transformar ideias em páginas claras, acessíveis e
-                agradáveis de usar. Meu objetivo é continuar praticando e evoluindo
-                em desenvolvimento front-end.
-            </p>
+            <div class="bio-card">
+                <div class="bio-header">
+                    <h2>Gabriel Fernandes</h2>
+                    <span class="bio-subtitle">Desenvolvedor de Sistemas • Americana, SP</span>
+                </div>
+
+                <div class="bio-columns">
+                    <p>
+                        Movido pelo propósito de criar soluções tecnológicas que gerem impacto positivo e ajudem pessoas.
+                        Minha trajetória começou na programação com <strong>micro:bit</strong> e foi marcada pela participação na
+                        <strong>Olimpíada Brasileira de Foguetes (MOBFOG)</strong>, experiências que fortaleceram meu raciocínio lógico
+                        e minha capacidade de resolver problemas.
+                    </p>
+
+                    <p>
+                        Na prática, sou o idealizador e desenvolvedor dos projetos web <strong>Estrela de Belém</strong>
+                        (portal de conteúdo católico) e <strong>Incluir</strong>. Fora das telas, busco equilíbrio através da leitura,
+                        da música — tocando violão — e da conexão com a natureza, praticando equitação.
+                    </p>
+                </div>
+
+                <div class="bio-tags" aria-label="Áreas e projetos">
+                    <span>micro:bit</span>
+                    <span>MOBFOG</span>
+                    <span>Estrela de Belém</span>
+                    <span>Incluir</span>
+                </div>
+            </div>
         </section>
 
         <section class="section section-tinted" id="projetos">
             <div class="container">
                 <p class="eyebrow">O que venho criando</p>
                 <h2>Projetos</h2>
-                <article class="project-card">
-                    <a class="project-image" href="projetos/orcas.html" aria-label="Abrir demonstração do projeto Vida Selvagem das Orcas">
-                        <img src="images/orca.svg" alt="">
-                    </a>
-                    <div class="project-content">
-                        <p class="project-type">Projeto de estudo</p>
-                        <h3>Vida Selvagem das Orcas</h3>
-                        <p>
-                            Página educativa sobre orcas, feita para praticar estruturação
-                            de conteúdo, navegação e estilos visuais com HTML e CSS.
-                        </p>
-                        <ul class="tag-list" aria-label="Tecnologias utilizadas">
-                            <li>HTML</li>
-                            <li>CSS</li>
-                            <li>Flexbox</li>
-                        </ul>
-                        <a class="text-link" href="projetos/orcas.html">Ver demonstração <span aria-hidden="true">→</span></a>
+                <div class="project-carousel" aria-label="Carrossel de projetos">
+                    <input class="project-carousel-radio" type="radio" name="projeto" id="projeto-estrela" checked>
+                    <input class="project-carousel-radio" type="radio" name="projeto" id="projeto-incluir">
+
+                    <div class="project-carousel-viewport">
+                        <div class="project-carousel-track">
+                            <article class="project-slide">
+                                <div class="project-card">
+                                    <a class="project-image" href="https://estrela-de-belem.netlify.app" target="_blank" rel="noopener noreferrer" aria-label="Abrir o site Estrela de Belém em uma nova aba">
+                                        <img src="images/estrela-de-belem.svg" alt="Capa do projeto Estrela de Belém">
+                                    </a>
+                                    <div class="project-content">
+                                        <p class="project-type">Projeto publicado</p>
+                                        <h3>Estrela de Belém</h3>
+                                        <p>
+                                            Um espaço de fé e comunidade com orações, liturgia diária,
+                                            conteúdos sobre santos e notícias da Igreja.
+                                        </p>
+                                        <a class="text-link" href="https://estrela-de-belem.netlify.app" target="_blank" rel="noopener noreferrer">
+                                            Acessar projeto <span aria-hidden="true">→</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="project-slide">
+                                <div class="project-card project-card-incluir">
+                                    <div class="project-image project-image-incluir">
+                                        <img src="images/incluir.png" alt="Logotipo do projeto Incluir">
+                                    </div>
+                                    <div class="project-content">
+                                        <p class="project-type">Projeto web</p>
+                                        <h3>Incluir</h3>
+                                        <p>Projeto web idealizado e desenvolvido por mim.</p>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
                     </div>
-                </article>
-                <p class="project-note">
-                    O repositório público deste projeto ainda não foi informado.
-                </p>
+
+                    <div class="project-carousel-controls" role="group" aria-label="Escolher projeto">
+                        <label for="projeto-estrela">Estrela de Belém</label>
+                        <label for="projeto-incluir">Incluir</label>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -154,6 +183,9 @@
                 <p class="eyebrow">Vamos nos conectar</p>
                 <h2>Conexões e redes</h2>
                 <p>Encontre meus perfis profissionais:</p>
+                <button class="button button-primary button-print" id="print-portfolio" type="button">
+                    Imprimir / Salvar em PDF
+                </button>
                 <div class="social-links">
                     <a class="button button-primary" href="https://github.com/gabrielfernandes200" target="_blank" rel="noopener noreferrer">GitHub</a>
                     <a class="button button-outline" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
@@ -166,7 +198,7 @@
 
     <footer class="site-footer">
         <div class="container">
-            <p>Portfólio de <span>[Seu nome]</span> · Desenvolvido com HTML e CSS.</p>
+            <p>Portfólio de <span>Gabriel Fernandes</span> · Desenvolvido com HTML, CSS e JavaScript.</p>
         </div>
     </footer>
 </body>

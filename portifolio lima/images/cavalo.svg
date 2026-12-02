@@ -16,13 +16,53 @@
     </linearGradient>
   </defs>
 
+  <style>
+    .leg {
+      transform-box: view-box;
+      animation: horse-step 0.42s ease-in-out infinite alternate;
+    }
+
+    .leg-back-left {
+      transform-origin: 92px 142px;
+    }
+
+    .leg-back-right {
+      transform-origin: 192px 142px;
+      animation-delay: -0.21s;
+    }
+
+    .leg-front-left {
+      transform-origin: 102px 134px;
+      animation-delay: -0.21s;
+    }
+
+    .leg-front-right {
+      transform-origin: 184px 134px;
+    }
+
+    @keyframes horse-step {
+      from {
+        transform: rotate(-18deg);
+      }
+
+      to {
+        transform: rotate(18deg);
+      }
+    }
+
+  </style>
+
   <ellipse cx="162" cy="236" rx="92" ry="9" fill="#020617" opacity="0.35"/>
 
-  <path fill="url(#pelagem-sombra)" d="M92 142 C82 158 82 178 86 196 L84 226 L93 226 L97 195 C102 180 108 162 110 144 Z"/>
-  <path fill="#270e02" d="M83 225 L93 225 L96 233 L81 233 Z"/>
+  <g class="leg leg-back-left">
+    <path fill="url(#pelagem-sombra)" d="M92 142 C82 158 82 178 86 196 L84 226 L93 226 L97 195 C102 180 108 162 110 144 Z"/>
+    <path fill="#270e02" d="M83 225 L93 225 L96 233 L81 233 Z"/>
+  </g>
 
-  <path fill="url(#pelagem-sombra)" d="M192 142 C198 158 206 168 216 174 L228 192 L221 196 L206 179 C194 170 186 158 182 142 Z"/>
-  <path fill="#270e02" d="M227 191 L220 195 L224 202 L232 197 Z"/>
+  <g class="leg leg-back-right">
+    <path fill="url(#pelagem-sombra)" d="M192 142 C198 158 206 168 216 174 L228 192 L221 196 L206 179 C194 170 186 158 182 142 Z"/>
+    <path fill="#270e02" d="M227 191 L220 195 L224 202 L232 197 Z"/>
+  </g>
 
   <path fill="url(#crina-grad)" d="M78 104 C48 100 26 124 24 162 C23 178 28 192 36 202 C35 186 38 172 44 160 C42 176 44 190 50 200 C54 180 58 160 66 142 C72 130 78 122 82 116 Z"/>
 
@@ -44,9 +84,13 @@
   <path fill="none" stroke="#451a03" stroke-width="1.5" stroke-linecap="round" d="M255 81 C260 81 264 79 267 77"/>
   <path fill="none" stroke="#78350f" stroke-width="1.8" stroke-linecap="round" d="M224 54 C221 63 226 70 234 70"/>
 
-  <path fill="url(#pelagem-principal)" d="M102 134 C94 152 98 174 108 192 L114 228 L123 228 L120 190 C122 172 126 154 124 136 Z"/>
-  <path fill="#270e02" d="M113 227 L123 227 L126 235 L111 235 Z"/>
+  <g class="leg leg-front-left">
+    <path fill="url(#pelagem-principal)" d="M102 134 C94 152 98 174 108 192 L114 228 L123 228 L120 190 C122 172 126 154 124 136 Z"/>
+    <path fill="#270e02" d="M113 227 L123 227 L126 235 L111 235 Z"/>
+  </g>
 
-  <path fill="url(#pelagem-principal)" d="M184 134 C182 154 184 174 186 194 L186 228 L195 228 L197 194 C200 174 204 154 202 134 Z"/>
-  <path fill="#270e02" d="M185 227 L195 227 L199 235 L184 235 Z"/>
+  <g class="leg leg-front-right">
+    <path fill="url(#pelagem-principal)" d="M184 134 C182 154 184 174 186 194 L186 228 L195 228 L197 194 C200 174 204 154 202 134 Z"/>
+    <path fill="#270e02" d="M185 227 L195 227 L199 235 L184 235 Z"/>
+  </g>
 </svg>
